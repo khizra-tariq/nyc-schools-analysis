@@ -1,0 +1,17 @@
+Day 1 – School Incident Analysis,,,,,,
+,,,,,,
+Answers:,"
+",,,,,"
+"
+Total rows:,6310,,,,,
+Unique schools:,1890,,,,,
+Most frequent incident type:,Non-criminal incidents (nocrim_n)	,,,,,
+Bronx incident %:,28.30%,,,,,
+,,,,,,
+Observations:,,,,,,
+• A small number of consolidated locations (multi-school buildings) account for a very high number of incidents.,,,,,,
+"For example, ""800 East Gun Hill Road – Consolidated Location (Bronx)"" alone recorded more than 130 incidents.",,,,,,
+This means school safety comparisons should be normalized by number of schools or student population.,,,,,,
+,,,,,,
+"• Although Brooklyn has the highest total number of incidents, the Bronx shows a higher concentration of incidents per school/building,",,,,,,
+indicating that safety risks are more clustered rather than evenly distributed.,,,,,,
